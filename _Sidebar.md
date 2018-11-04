@@ -6,7 +6,7 @@
     * [[Time Widget|Time Widget]]
 * _Developer Guide_
     * [[Use Case Diagram|Use Case Diagram]]
-    * [[Publishing|Publishing to GitHub Pages]]
+    * [[Publishing|Publishing to GitHub]]
     * [[REST API|REST Services API]]
     * [[Design Guidelines|Software Design Guidelines]]
 * [[Glossary|glossary]]
