@@ -1,4 +1,3 @@
-# Deploy to GitHub Pages
 The [WMT](https://worlwind.earth/wildfire) is hosted on GitHub pages from this project's `gh-pages` branch. 
 
 ### Setup
