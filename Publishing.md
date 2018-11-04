@@ -1,5 +1,5 @@
 # Deploy to GitHub Pages
-The [Explorer](https://worlwind.earth/explorer) is hosted on GitHub pages from this project's `gh-pages` branch. 
+The [WMT](https://worlwind.earth/wildfire) is hosted on GitHub pages from this project's `gh-pages` branch. 
 
 ### Setup
 Publishing is accomplished via the [gh-pages](https://www.npmjs.com/package/gh-pages) npm plugin. The `package.json` file contains a script entry that instructs the plugin to publish everything in the `root` folder to the `gh-pages` branch. The following snippet from `package.json` shows the configuration.
