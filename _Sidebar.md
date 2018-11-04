@@ -7,4 +7,5 @@
 * _Developer Guide_
     * [[Use Case Diagram|Use Case Diagram]]
     * [[Publishing to GitHub Pages|Publishing]]
+    * [[Software Design Guidelines|Software Design Guidelines]]
 * [[Glossary|glossary]]
