@@ -7,5 +7,6 @@
 * _Developer Guide_
     * [[Use Case Diagram|Use Case Diagram]]
     * [[Publishing to GitHub Pages|Publishing]]
-    * [[Software Design Guidelines|Software Design Guidelines]]
+    * [[REST API|REST Services API]]
+    * [[Design Guidelines|Software Design Guidelines]]
 * [[Glossary|glossary]]
