@@ -73,7 +73,7 @@ This section's guidelines are based for the most part on the **Web World Wind De
 1.    "Protected" methods whose calling client can't be trusted validate their arguments and throw an appropriate exception.
 1.    When validating arguments, do not validate for type. Just validate non-Number arguments for existence and appropriateness to the function. Validate arrays for sufficient length when the necessary length is known a priori.
 
-# #Code Formatting
+## Code Formatting
 
 1.    All WMTweb  code follows the same style and conventions and looks the same in style and format.
 1.    WMTweb  code is heavily commented. The comments describe both the what and how of a block of code.
